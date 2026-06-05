@@ -1,0 +1,16 @@
+version: 1
+name: template-case-file-patterns
+description: Include-only rendering and binary copy template case.
+variables:
+  enabled: true
+  filePatterns:
+    mode: include
+    patterns:
+      - "rendered/**/*.txt"
+      - "rendered/**/*.md"
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      message: Project name
+      required: true
+hooks: {}
